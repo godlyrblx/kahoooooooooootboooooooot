@@ -1,0 +1,4 @@
+aiohttp>=3.10.10
+kahoot>=1.1.0
+KahootPY>=0.1.4
+requests>=2.32.5
